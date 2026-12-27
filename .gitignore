@@ -1,0 +1,43 @@
+# === Java / Maven / Gradle ===
+target/
+build/
+*.class
+*.jar
+*.war
+*.ear
+*.log
+hs_err_pid*
+replay_pid*
+.mvn/timing.properties
+!.mvn/wrapper/maven-wrapper.jar
+
+# === IDEs (IntelliJ & VS Code) ===
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.classpath
+.project
+.settings/
+
+# === Environment & Secrets ===
+.env
+.env.*
+!.env.example
+application-local.properties
+application-local.yml
+
+# === OS / Misc ===
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+
+# === Netlify ===
+.netlify/
